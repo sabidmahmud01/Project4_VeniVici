@@ -1,0 +1,106 @@
+.App {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 10px;
+}
+
+button {
+  margin: 5px;
+  padding: 10px 14px;
+  border: 1px solid #555;
+  border-radius: 6px;
+  background-color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #eeeeee;
+}
+
+.discover {
+  background-color: #4059ad;
+  color: white;
+  border: none;
+}
+
+.discover:hover {
+  background-color: #33498f;
+}
+
+.main-content {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 25px;
+  margin-top: 25px;
+}
+
+.pokemon-card,
+.ban-list,
+.history {
+  border: 1px solid #cccccc;
+  border-radius: 8px;
+  padding: 20px;
+  background-color: white;
+}
+
+.pokemon-card {
+  width: 430px;
+}
+
+.pokemon-card img {
+  width: 260px;
+  max-width: 100%;
+}
+
+.attributes {
+  display: flex;
+  flex-direction: column;
+  margin-top: 15px;
+}
+
+.ban-list {
+  width: 230px;
+  min-height: 250px;
+}
+
+.ban-list button {
+  background-color: #f2d7d5;
+}
+
+.message {
+  color: #a33;
+  font-weight: bold;
+}
+
+.history {
+  margin-top: 25px;
+}
+
+.history-item {
+  display: inline-block;
+  width: 120px;
+  margin: 10px;
+  vertical-align: top;
+}
+
+.history-item img {
+  width: 80px;
+}
+
+@media (max-width: 700px) {
+  .main-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .pokemon-card,
+  .ban-list {
+    width: 100%;
+  }
+}
